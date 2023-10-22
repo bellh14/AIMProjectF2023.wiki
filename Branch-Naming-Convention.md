@@ -8,12 +8,14 @@
      - ModelTraining
      - Website
      - Evaluation
-- Component: Part of each label (non-exhaustive)
+- Component: Part of each label (non-exhaustive, though planning will be part of every one)
      - DataCollection
+          - Planning
           - WebScraping
           - API 
           - PreBuilt
      - Preprocessing
+          - Planning
           - Cleaning
           - Conversions
           - Analysis
@@ -24,6 +26,6 @@
           - VacationCosts
 
 so this would look like:
-`Data-Collection/Web-Scraping/vacation-costs`
+`DataCollection/WebScraping/VacationCosts`
 
 - This will create a nice dropdown menu in your git gui application making it much easier to keep track of different branches.
